@@ -1,13 +1,5 @@
 /* Base */
 
-body {
-    background-color:rgb(255, 145, 0);
-}
-
-.back {
-    margin-top: 25px;
-}
-
 p {
     margin: 50px;
 }
@@ -27,8 +19,8 @@ p {
     max-width: 80vw;
     margin: 20px auto;
     padding: 25px;
-    background-color: rgb(85, 63, 30);
-    border: 2px solid orange;
+    background-color: rgb(43, 26, 0);
+    border: 2px solid rgb(88, 63, 15);
     border-radius: 30px;
     box-shadow: 0px 5px 15px rgba(255,255,255, 0.08);
     transition: 0.3s ease-in-out;
@@ -40,6 +32,15 @@ p {
     transform: translateY(-25px);
 }
 
+.player-img img {
+    width: 1000px;
+    height: 1000px;
+}
+
+.player-img img.spin {
+    animation: spin 3s linear infinite;
+}
+
 .player-img {
     margin: 0 auto;
 }
@@ -49,6 +50,15 @@ p {
     margin-top: 10px;
 }
 
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
 /* Options */
 
 .options img {
@@ -60,7 +70,7 @@ p {
 }
 
 .options img:hover {
-    width: 250px;
+    scale: (1.3);
     height: 250px;
     border: 5px solid black;
 }
@@ -89,4 +99,18 @@ p {
 .options img:nth-child(4):hover {
     z-index: 10;
     transform: scale(1.15);
+}
+
+/* Volume */
+.volume {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.volume input {
+    cursor: pointer;
+    width: 150px;
 }
