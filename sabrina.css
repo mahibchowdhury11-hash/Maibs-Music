@@ -43,6 +43,33 @@ img {
 
 .art-stack img[alt="Sabrina Carpenter"] {
     display: block;
+    width: 250px;
+    height: 250px;
     object-fit: cover;
     border-radius: 20px;
+}
+
+#cd {
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    z-index: 5;
+    pointer-events: none;
+}
+
+@keyframes spin-cd {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+#cd.spinning {
+    animation: spin-cd 10s linear infinite;
 }

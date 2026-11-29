@@ -43,6 +43,8 @@ img {
 
 .art-stack img[alt="Michael Jackson Picture"] {
     display: block;
+    width: 250px;
+    height: 250px;
     object-fit: cover;
     border-radius: 20px;
 }
