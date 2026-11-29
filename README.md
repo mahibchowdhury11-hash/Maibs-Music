@@ -1,0 +1,23 @@
+#Maibs Music Gallery 
+Mahib Chowdhury
+
+Week 6 - Terra
+
+I made a Music Gallery and a Music Player that is about 4 different artists with music that is pretty different from each other. Those artists are Michael Jackson, Sabrina Carpenter, Lil Uzi Vert, and Lastly Glaive. In this music gallery you can check out a 30 - 50 second clip of their music. In my music gallery you can only check out one song because this is only an introduction to the artists and not actually all their music.
+
+Other than the Music Gallery which is the main page there is a music player that I mentioned. When opening the music player you will get 4 options. Those options are images of the 4 artists and if you click on one of the artists then their song will start playing. A full song will play and not just a 30 - 50 second clip. 
+
+The reason that I made this website is because I wanted a way to be able to connect 4 amazing artists with different music styles onto a singular page.
+
+How to use my website:
+
+Step 1: Open the website and scroll through the main page/the gallery.
+Step 2: Click on one of the 4 artists.
+Step 3: Play the music on the page by clicking the play button.
+Step 4: After checking out an artist check out the other three
+Step 5: After checking out the artists click on the music player in the topbar. It is the second option.
+Step 6: Click on one of the 4 images of the artists on the music player page. This will start playing their music.
+Step 7: Check out the other 3 songs.
+Step 8: Enjoy the website!
+
+Images of my Website.
