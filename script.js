@@ -12,7 +12,7 @@
 
         img.style.cursor = "pointer";
 
-        img.addEventListener("click", function() {
+        img.addEventL istener("click", function() {
 
             let artist = img.dataset.artist;
             let song = img.dataset.song || "a song";
