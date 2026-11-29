@@ -23,21 +23,29 @@
 <div class="player">
 
     <div class="mj-info">
-    
-        <img src="images/mj.png" alt="Billie Jean Picture of MJ">
+        <div class="art-stack">  
 
-            <h2>Billie Jean</h2>
-            <p>Michael Jackson</p>
+            <img src="images/mj.png" alt="Michael Jackson Picture">
+            <img src="images/cd.png" alt="CD" id="cd">
+
+        </div>
+
+        <div class="song-meta">
+
+                <h2>Billie Jean</h2>
+                <p>Michael Jackson</p>
+
+        </div>
 
     </div>
 
-        <audio controls>
+        <audio id="audioPlayer" controls>
             <source src="music/billie_jean.mp3" type="audio/mpeg">
         </audio>     
 
 </div>
 
 
-
+<script src="mj.js"></script>
         </body>
     </html>

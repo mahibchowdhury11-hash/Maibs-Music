@@ -32,6 +32,8 @@ img {
     margin-bottom: 25px;
 }
 
+/* Spinning Cd */
+
 .art-stack {
     position: relative;
     width: 250px;
@@ -41,8 +43,6 @@ img {
 
 .art-stack img[alt="Glaive Picture"] {
     display: block;
-    width: 250px;
-    height: 250px;
     object-fit: cover;
     border-radius: 20px;
 }

@@ -25,9 +25,24 @@ img {
 
 /* Song Info */
 
-.mj-info {
+.sabrina-info {
     display: flex;
     align-items: center;
     gap: 20px;
     margin-bottom: 25px;
+}
+
+/* Spinning Cd */
+
+.art-stack {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    flex-shrink: 0;
+}
+
+.art-stack img[alt="Sabrina Carpenter"] {
+    display: block;
+    object-fit: cover;
+    border-radius: 20px;
 }
