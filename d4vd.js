@@ -9,7 +9,7 @@ function hideElement(id) {
 }
 
 function showElement(id) {
-    const  el = document.getElementById(id);
+    const el = document.getElementById(id);
     if (el) {
         el.style.display = "";
     }

@@ -8,7 +8,7 @@ img {
 }
 
 .player {
-    max-width: 80;
+    max-width: 80vw;
     margin: 60px;
     padding: 25px;
     background-color: gray;
