@@ -11,14 +11,24 @@ The reason that I made this website is because I wanted a way to be able to conn
 
 How to use my website:
 
+
 Step 1: Open the website and scroll through the main page/the gallery.
+
 Step 2: Click on one of the 4 artists.
+
 Step 3: Play the music on the page by clicking the play button.
+
 Step 4: After checking out an artist check out the other three
+
 Step 5: After checking out the artists click on the music player in the topbar. It is the second option.
+
 Step 6: Click on one of the 4 images of the artists on the music player page. This will start playing their music.
+
 Step 7: Check out the other 3 songs.
+
 Step 8: Enjoy the website!
+
+
 
 Images of my Website.
 
